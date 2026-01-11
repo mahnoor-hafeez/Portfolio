@@ -1,0 +1,23 @@
+{
+  "name": "mahnoor-hafeez-portfolio",
+  "version": "1.0.0",
+  "description": "MERN Stack Portfolio Website for Mahnoor Hafeez",
+  "private": true,
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "portfolio",
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "nodejs"
+  ],
+  "author": "Mahnoor Hafeez",
+  "license": "MIT"
+}
+
